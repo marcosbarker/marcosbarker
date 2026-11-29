@@ -146,8 +146,68 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2033%20mins-blue?style=flat)
 
+**I'm an Early 🐤** 
 
- Last Updated on 28/11/2026 06:13:19 UTC
+```text
+🌞 Morning                429 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+🌆 Daytime                1167 commits        ███████████░░░░░░░░░░░░░░   44.14 % 
+🌃 Evening                650 commits         ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
+🌙 Night                  398 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   409 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
+Tuesday                  456 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+Wednesday                352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+Thursday                 317 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+Friday                   474 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
+Saturday                 267 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
+Sunday                   369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: America/Sao_Paulo
+
+🔥 Editors: 
+Chrome                   53 hrs 16 mins      ████████████████████████░   96.45 % 
+Visual Studio            44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+Copilot CLI              42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+Copilot                  22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+VS Code                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+
+💻 Operating System: 
+Windows                  55 hrs 13 mins      █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 1 hr 9 mins (2.1%)
+
+✍️ 16 lines written by AI, 2 lines written by hand (88.89% AI-written)
+
+🔤 1,793,574 Input Tokens, 114,024 Output Tokens
+
+💵 $8.52 Estimated AI Cost This Week
+
+🧠 3 AI Sessions, 14 AI Prompts
+
+Sonnet                   24 lines            █████████████████████████   100.00 % 
+Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 88.89% of written lines came from AI
+📄 Detailed Prompter — average 776 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 33.33% of changed lines were hand-edited
+```
+
+
+ Last Updated on 29/11/2026 05:32:32 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
