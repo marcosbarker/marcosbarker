@@ -142,7 +142,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C718%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C718%20hrs%2050%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-142%20hrs%2033%20mins-blue?style=flat)
 
@@ -173,41 +173,41 @@ Sunday                   369 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 🔥 Editors: 
-Chrome                   58 hrs 13 mins      ████████████████████████░   96.75 % 
-Visual Studio            44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
-Copilot CLI              42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
-Copilot                  22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
-VS Code                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Chrome                   63 hrs 4 mins       █████████████████████████   98.64 % 
+Copilot CLI              19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+Visual Studio            19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+Copilot                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+VS Code                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Windows                  60 hrs 11 mins      █████████████████████████   100.00 % 
+Windows                  63 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 9 mins (1.92%)
+⏱ AI Coding Time: 32 mins (0.84%)
 
-✍️ 16 lines written by AI, 2 lines written by hand (88.89% AI-written)
+✍️ 0 lines written by AI, 3 lines written by hand (0.0% AI-written)
 
-🔤 1,793,574 Input Tokens, 114,024 Output Tokens
+🔤 182,072 Input Tokens, 684 Output Tokens
 
-💵 $8.52 Estimated AI Cost This Week
+💵 $1.85 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 14 AI Prompts
+🧠 2 AI Sessions, 8 AI Prompts
 
-Sonnet                   24 lines            █████████████████████████   100.00 % 
+Sonnet                   6 lines             █████████████████████████   100.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 88.89% of written lines came from AI
-📄 Detailed Prompter — average 776 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 33.33% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 107 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/12/2026 14:10:36 UTC
+ Last Updated on 02/12/2026 20:01:46 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
