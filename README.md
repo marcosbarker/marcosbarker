@@ -142,9 +142,9 @@
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C723%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C723%20hrs%2015%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%2043%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%2055%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -173,44 +173,44 @@ Sunday                   369 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 🔥 Editors: 
-Chrome                   55 hrs 13 mins      ███████████████████████░░   93.05 % 
-Visual                   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
-VS Code                  1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-Copilot CLI              1 hr 4 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-Visual Studio            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+Chrome                   52 hrs 20 mins      ████████████████████████░   94.22 % 
+Visual                   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+VS Code                  1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
+Visual Studio            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 
 💻 Operating System: 
-Windows                  59 hrs 20 mins      █████████████████████████   100.00 % 
+Windows                  55 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 38 mins (6.14%)
+⏱ AI Coding Time: 2 hrs 36 mins (4.7%)
 
-✍️ 47 lines written by AI, 35 lines written by hand (57.32% AI-written)
+✍️ 36 lines written by AI, 35 lines written by hand (50.7% AI-written)
 
-🔤 5,637,530 Input Tokens, 110,068 Output Tokens
+🔤 2,192,163 Input Tokens, 16,515 Output Tokens
 
-💵 $20.68 Estimated AI Cost This Week
+💵 $14.49 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 93 AI Prompts
+🧠 7 AI Sessions, 83 AI Prompts
 
-Qwen                     36 lines            █████████████████░░░░░░░░   66.67 % 
-Sonnet                   18 lines            ████████░░░░░░░░░░░░░░░░░   33.33 % 
+Qwen                     36 lines            █████████████████████░░░░   85.71 % 
+Sonnet                   6 lines             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 57.32% of written lines came from AI
-📝 Concise Prompter — average 96 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🔍 Hands-On Reviewer — 64.96% of changed lines were hand-edited
+⚖️ Balanced with AI — 50.7% of written lines came from AI
+📝 Concise Prompter — average 446 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🔍 Hands-On Reviewer — 71.2% of changed lines were hand-edited
 ```
 
 
- Last Updated on 11/12/2026 13:37:14 UTC
+ Last Updated on 12/12/2026 13:37:46 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
