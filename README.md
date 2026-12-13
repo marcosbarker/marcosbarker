@@ -173,44 +173,44 @@ Sunday                   369 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 🔥 Editors: 
-Chrome                   52 hrs 20 mins      ████████████████████████░   94.22 % 
-Visual                   1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
-VS Code                  1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.32 % 
-Visual Studio            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
-Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
+Chrome                   40 hrs 27 mins      ████████████████████████░   97.33 % 
+VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+Visual Studio            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+Postman                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-Windows                  55 hrs 29 mins      █████████████████████████   100.00 % 
+Windows                  41 hrs 30 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 36 mins (4.7%)
+⏱ AI Coding Time: 43 mins (1.74%)
 
-✍️ 36 lines written by AI, 35 lines written by hand (50.7% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 2,192,163 Input Tokens, 16,515 Output Tokens
+🔤 2,163,436 Input Tokens, 11,949 Output Tokens
 
-💵 $14.49 Estimated AI Cost This Week
+💵 $14.43 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 83 AI Prompts
+🧠 4 AI Sessions, 13 AI Prompts
 
-Qwen                     36 lines            █████████████████████░░░░   85.71 % 
-Sonnet                   6 lines             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Sonnet                   6 lines             █████████████████████████   100.00 % 
 Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Vscode                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 50.7% of written lines came from AI
-📝 Concise Prompter — average 446 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
-🔍 Hands-On Reviewer — 71.2% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📚 Verbose Prompter — average 2,387 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 12/12/2026 13:37:46 UTC
+ Last Updated on 13/12/2026 11:35:31 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
