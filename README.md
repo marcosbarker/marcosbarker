@@ -142,7 +142,7 @@
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C723%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C723%20hrs%2022%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-147%20hrs%2055%20mins-blue?style=flat)
 
@@ -173,20 +173,20 @@ Sunday                   369 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 🔥 Editors: 
-Chrome                   32 hrs 10 mins      ████████████████████████░   96.67 % 
-VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Visual Studio            15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
-Postman                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Chrome                   30 hrs 51 mins      ████████████████████████░   96.10 % 
+VS Code                  35 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+Visual Studio            24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Copilot CLI              12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
+Postman                  3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
 
 💻 Operating System: 
-Windows                  33 hrs 13 mins      █████████████████████████   100.00 % 
+Windows                  32 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 43 mins (2.17%)
+⏱ AI Coding Time: 43 mins (2.25%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
@@ -210,7 +210,7 @@ Github-Copilot-Cli       0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 15/12/2026 18:14:01 UTC
+ Last Updated on 16/12/2026 10:59:46 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
