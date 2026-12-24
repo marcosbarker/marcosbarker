@@ -173,43 +173,42 @@ Sunday                   369 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 🔥 Editors: 
-Chrome                   30 hrs 34 mins      ███████████████████████░░   92.58 % 
-Visual Studio            2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
-VS Code                  10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Chrome                   28 hrs 44 mins      ███████████████████████░░   92.68 % 
+Visual Studio            2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Windows                  32 hrs 58 mins      █████████████████████████   100.00 % 
+Windows                  30 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 21 mins (7.15%)
+⏱ AI Coding Time: 2 hrs 10 mins (7.03%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 463,781 Input Tokens, 41,617 Output Tokens
+🔤 185,672 Input Tokens, 40,344 Output Tokens
 
-💵 $4.04 Estimated AI Cost This Week
+💵 $2.63 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 26 AI Prompts
+🧠 4 AI Sessions, 19 AI Prompts
 
 Sonnet                   6 lines             █████████████████████████   100.00 % 
-Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 113 characters per prompt
+📝 Concise Prompter — average 119 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 04:45:22 UTC
+ Last Updated on 24/12/2026 04:51:00 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
