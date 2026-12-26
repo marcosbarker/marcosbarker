@@ -146,69 +146,8 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-150%20hrs%2018%20mins-blue?style=flat)
 
-**I'm an Early 🐤** 
 
-```text
-🌞 Morning                429 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-🌆 Daytime                1167 commits        ███████████░░░░░░░░░░░░░░   44.12 % 
-🌃 Evening                651 commits         ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
-🌙 Night                  398 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
-```
-📅 **I'm Most Productive on Friday** 
-
-```text
-Monday                   409 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-Tuesday                  456 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Wednesday                352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Thursday                 317 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
-Friday                   475 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-Saturday                 267 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
-Sunday                   369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Sao_Paulo
-
-🔥 Editors: 
-Chrome                   25 hrs 30 mins      ███████████████████████░░   91.81 % 
-Visual Studio            2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
-Copilot CLI              2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
-
-💻 Operating System: 
-Windows                  27 hrs 43 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 2 hrs 10 mins (7.85%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 185,672 Input Tokens, 40,344 Output Tokens
-
-💵 $2.63 Estimated AI Cost This Week
-
-🧠 4 AI Sessions, 19 AI Prompts
-
-Sonnet                   6 lines             █████████████████████████   100.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Cline-Cli                0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 119 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
-```
-
-
- Last Updated on 25/12/2026 04:35:41 UTC
+ Last Updated on 26/12/2026 04:32:56 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
