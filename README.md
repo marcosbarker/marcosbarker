@@ -142,68 +142,12 @@
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C728%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C729%20hrs%2033%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-157%20hrs%2041%20mins-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                429 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-🌆 Daytime                1167 commits        ███████████░░░░░░░░░░░░░░   44.12 % 
-🌃 Evening                651 commits         ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
-🌙 Night                  398 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
-```
-📅 **I'm Most Productive on Friday** 
-
-```text
-Monday                   409 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
-Tuesday                  456 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
-Wednesday                352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-Thursday                 317 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
-Friday                   475 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-Saturday                 267 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
-Sunday                   369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
-```
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-160%20hrs%2050%20mins-blue?style=flat)
 
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Sao_Paulo
-
-🔥 Editors: 
-Chrome                   13 hrs              ████████████████░░░░░░░░░   62.59 % 
-Visual Studio            7 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   37.41 % 
-
-💻 Operating System: 
-Windows                  20 hrs 46 mins      █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 7 hrs 23 mins (35.57%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 837,111 Input Tokens, 246,195 Output Tokens
-
-💵 $0.31 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 66 AI Prompts
-
-Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 462 characters per prompt
-🔁 Iterative Prompter — average 22 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
-```
-
-
- Last Updated on 31/12/2026 04:58:20 UTC
+ Last Updated on 01/01/2027 05:18:46 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
