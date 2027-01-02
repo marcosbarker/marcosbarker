@@ -146,8 +146,64 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-160%20hrs%2050%20mins-blue?style=flat)
 
+**I'm an Early 🐤** 
 
- Last Updated on 01/01/2027 05:18:46 UTC
+```text
+🌞 Morning                429 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
+🌆 Daytime                1167 commits        ███████████░░░░░░░░░░░░░░   44.12 % 
+🌃 Evening                651 commits         ██████░░░░░░░░░░░░░░░░░░░   24.61 % 
+🌙 Night                  398 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   409 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+Tuesday                  456 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+Wednesday                352 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+Thursday                 317 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.98 % 
+Friday                   475 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+Saturday                 267 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+Sunday                   369 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.95 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: America/Sao_Paulo
+
+🔥 Editors: 
+Chrome                   16 hrs 19 mins      ███████████████░░░░░░░░░░   58.10 % 
+Visual Studio            11 hrs 46 mins      ██████████░░░░░░░░░░░░░░░   41.90 % 
+
+💻 Operating System: 
+Windows                  28 hrs 5 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 10 hrs 38 mins (37.9%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 1,518,902 Input Tokens, 321,493 Output Tokens
+
+💵 $0.44 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 97 AI Prompts
+
+Qwen                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📄 Detailed Prompter — average 1,213 characters per prompt
+🔁 Iterative Prompter — average 24 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+```
+
+
+ Last Updated on 02/01/2027 04:49:42 UTC
 <!--END_SECTION:waka-->
 
 <!--INICIO GRAFICO-->
